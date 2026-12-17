@@ -128,7 +128,7 @@ Knowledge_Ops/
 ### Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/LakshanXFury/Knowledge_Ops
 cd Knowledge_Ops
 uv sync
 ```
