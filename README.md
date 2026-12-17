@@ -80,7 +80,7 @@ flowchart TD
 | Question | Path taken | Result |
 |----------|-----------|--------|
 | *"What automation tools does he use?"* | Retrieve → grade (high) → answer | Answered from the document, with source and page |
-| *"Which of those did he use at Capgemini?"* | `prepare` expands "those" into the tool list → retrieve → answer | Correct follow-up using conversation memory |
+| *"Which of those did he use at <Company Name> ?"* | `prepare` expands "those" into the tool list → retrieve → answer | Correct follow-up using conversation memory |
 | *"Does he know Java?"* | Retrieve → grade → answer | "Not mentioned" and lists the languages that *are* in the document |
 | *"What is the latest stable version of Playwright?"* | Retrieve (low) → rewrite ×2 → web fallback | Answer sourced from web search |
 | *"What is his favorite food?"* | Retrieve (low) → rewrite ×2 → web fallback → nothing found | "I don't know", with no fabricated answer |
